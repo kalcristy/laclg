@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Campus Drive Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h2>🎓 Campus Drive</h2>
+
+        <ul id="studentList"></ul>
+        <p class="status" id="status">Loading students...</p>
+
+        <hr class="divider">
+
+        <input type="text" id="name"    placeholder="Student Name">
+        <input type="text" id="company" placeholder="Company Name">
+
+        <button onclick="addStudent()">➕ Add Student</button>
+        <button class="btn-refresh" onclick="loadStudents()">🔄 Refresh List</button>
+
+        <div id="addedBox" class="added-box"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
